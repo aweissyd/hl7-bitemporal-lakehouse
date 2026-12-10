@@ -1,0 +1,58 @@
+{
+  "batches": 5,
+  "messages": 9943,
+  "facts": 17626,
+  "redeliveries_dropped": 466,
+  "apply_s_p50": 32.39,
+  "e2e_latency_s_p50": 56.98,
+  "e2e_latency_s_max": 69.58,
+  "trigger_seconds": 5,
+  "batches_detail": [
+    {
+      "batch_id": 1,
+      "messages": 315,
+      "new": 303,
+      "redeliveries": 12,
+      "facts": 323,
+      "apply_s": 23.24,
+      "e2e_latency_s_max": 27.41
+    },
+    {
+      "batch_id": 2,
+      "messages": 2432,
+      "new": 2325,
+      "redeliveries": 107,
+      "facts": 3940,
+      "apply_s": 32.39,
+      "e2e_latency_s_max": 56.98
+    },
+    {
+      "batch_id": 3,
+      "messages": 3274,
+      "new": 3113,
+      "redeliveries": 161,
+      "facts": 6148,
+      "apply_s": 35.11,
+      "e2e_latency_s_max": 68.18
+    },
+    {
+      "batch_id": 4,
+      "messages": 3552,
+      "new": 3390,
+      "redeliveries": 162,
+      "facts": 6809,
+      "apply_s": 33.74,
+      "e2e_latency_s_max": 69.58
+    },
+    {
+      "batch_id": 5,
+      "messages": 370,
+      "new": 346,
+      "redeliveries": 24,
+      "facts": 406,
+      "apply_s": 15.65,
+      "e2e_latency_s_max": 50.99
+    }
+  ],
+  "producer_rate_msgs_per_s": 100
+}

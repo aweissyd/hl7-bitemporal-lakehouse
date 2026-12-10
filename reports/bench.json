@@ -1,0 +1,489 @@
+{
+  "dataset": {
+    "patients": 3000,
+    "messages": 28568,
+    "encounters": 6097,
+    "lab_results": 27387,
+    "duplicate_registrations_merged": 150,
+    "erroneous_merges_reversed": 30
+  },
+  "accuracy_by_profile": {
+    "clean": {
+      "deliveries": 28568,
+      "redeliveries": 0,
+      "out_of_order_share": 0.0,
+      "naive": {
+        "patients_true": 3000,
+        "patients_reported": 3042,
+        "ghost_patients": 46,
+        "missing_patients": 4,
+        "demographics_exact": 0.9967,
+        "encounter_owner": 0.9888,
+        "encounter_state": 1.0,
+        "lab_owner": 0.9949,
+        "lab_value": 1.0,
+        "facts_misattributed": 208,
+        "wrong_merge_records_restored": 0.5549
+      },
+      "guarded": {
+        "patients_true": 3000,
+        "patients_reported": 3000,
+        "ghost_patients": 0,
+        "missing_patients": 0,
+        "demographics_exact": 0.995,
+        "encounter_owner": 0.9957,
+        "encounter_state": 1.0,
+        "lab_owner": 0.9942,
+        "lab_value": 1.0,
+        "facts_misattributed": 184,
+        "wrong_merge_records_restored": 0.4945
+      },
+      "bitemporal_lake": {
+        "patients_true": 3000,
+        "patients_reported": 3000,
+        "ghost_patients": 0,
+        "missing_patients": 0,
+        "demographics_exact": 1.0,
+        "encounter_owner": 1.0,
+        "encounter_state": 1.0,
+        "lab_owner": 1.0,
+        "lab_value": 1.0,
+        "facts_misattributed": 0,
+        "wrong_merge_records_restored": 1.0
+      }
+    },
+    "jitter": {
+      "deliveries": 28568,
+      "redeliveries": 0,
+      "out_of_order_share": 0.2734,
+      "naive": {
+        "patients_true": 3000,
+        "patients_reported": 3042,
+        "ghost_patients": 46,
+        "missing_patients": 4,
+        "demographics_exact": 0.9967,
+        "encounter_owner": 0.9888,
+        "encounter_state": 1.0,
+        "lab_owner": 0.9949,
+        "lab_value": 1.0,
+        "facts_misattributed": 208,
+        "wrong_merge_records_restored": 0.5549
+      },
+      "guarded": {
+        "patients_true": 3000,
+        "patients_reported": 3000,
+        "ghost_patients": 0,
+        "missing_patients": 0,
+        "demographics_exact": 0.995,
+        "encounter_owner": 0.9957,
+        "encounter_state": 1.0,
+        "lab_owner": 0.9942,
+        "lab_value": 1.0,
+        "facts_misattributed": 184,
+        "wrong_merge_records_restored": 0.4945
+      },
+      "bitemporal_lake": {
+        "patients_true": 3000,
+        "patients_reported": 3000,
+        "ghost_patients": 0,
+        "missing_patients": 0,
+        "demographics_exact": 1.0,
+        "encounter_owner": 1.0,
+        "encounter_state": 1.0,
+        "lab_owner": 1.0,
+        "lab_value": 1.0,
+        "facts_misattributed": 0,
+        "wrong_merge_records_restored": 1.0
+      }
+    },
+    "moderate": {
+      "deliveries": 29127,
+      "redeliveries": 559,
+      "out_of_order_share": 0.3016,
+      "naive": {
+        "patients_true": 3000,
+        "patients_reported": 3044,
+        "ghost_patients": 47,
+        "missing_patients": 3,
+        "demographics_exact": 0.996,
+        "encounter_owner": 0.9888,
+        "encounter_state": 0.9951,
+        "lab_owner": 0.9949,
+        "lab_value": 0.9987,
+        "facts_misattributed": 208,
+        "wrong_merge_records_restored": 0.5577
+      },
+      "guarded": {
+        "patients_true": 3000,
+        "patients_reported": 2999,
+        "ghost_patients": 0,
+        "missing_patients": 1,
+        "demographics_exact": 0.9943,
+        "encounter_owner": 0.9956,
+        "encounter_state": 1.0,
+        "lab_owner": 0.9942,
+        "lab_value": 1.0,
+        "facts_misattributed": 187,
+        "wrong_merge_records_restored": 0.4863
+      },
+      "bitemporal_lake": {
+        "patients_true": 3000,
+        "patients_reported": 3000,
+        "ghost_patients": 0,
+        "missing_patients": 0,
+        "demographics_exact": 1.0,
+        "encounter_owner": 1.0,
+        "encounter_state": 1.0,
+        "lab_owner": 1.0,
+        "lab_value": 1.0,
+        "facts_misattributed": 0,
+        "wrong_merge_records_restored": 1.0
+      }
+    },
+    "severe": {
+      "deliveries": 30085,
+      "redeliveries": 1517,
+      "out_of_order_share": 0.3595,
+      "naive": {
+        "patients_true": 3000,
+        "patients_reported": 3040,
+        "ghost_patients": 44,
+        "missing_patients": 4,
+        "demographics_exact": 0.9963,
+        "encounter_owner": 0.9892,
+        "encounter_state": 0.9823,
+        "lab_owner": 0.9947,
+        "lab_value": 0.9954,
+        "facts_misattributed": 212,
+        "wrong_merge_records_restored": 0.5495
+      },
+      "guarded": {
+        "patients_true": 3000,
+        "patients_reported": 3000,
+        "ghost_patients": 0,
+        "missing_patients": 0,
+        "demographics_exact": 0.9947,
+        "encounter_owner": 0.9957,
+        "encounter_state": 1.0,
+        "lab_owner": 0.9941,
+        "lab_value": 1.0,
+        "facts_misattributed": 187,
+        "wrong_merge_records_restored": 0.4863
+      },
+      "bitemporal_lake": {
+        "patients_true": 3000,
+        "patients_reported": 3000,
+        "ghost_patients": 0,
+        "missing_patients": 0,
+        "demographics_exact": 1.0,
+        "encounter_owner": 1.0,
+        "encounter_state": 1.0,
+        "lab_owner": 1.0,
+        "lab_value": 1.0,
+        "facts_misattributed": 0,
+        "wrong_merge_records_restored": 1.0
+      }
+    }
+  },
+  "convergence": {
+    "runs": [
+      {
+        "profile": "clean",
+        "seed": 101,
+        "seconds": 6.42
+      },
+      {
+        "profile": "severe",
+        "seed": 202,
+        "seconds": 6.94
+      },
+      {
+        "profile": "severe",
+        "seed": 303,
+        "seconds": 6.08
+      }
+    ],
+    "identical_gold": true,
+    "patients": 3000
+  },
+  "spark_engine": {
+    "profile": "severe",
+    "micro_batches": 24,
+    "deliveries": 30085,
+    "messages_new": 28568,
+    "redeliveries_dropped": 1517,
+    "facts": 53092,
+    "ingest_seconds_total": 717.1,
+    "wall_seconds_total": 872.2,
+    "throughput_msgs_per_s": 39.8,
+    "batch_seconds_p50": 31.25,
+    "batch_seconds_p95": 35.95,
+    "gold_view_ms_p50": 7340.5,
+    "silver_rows": 52451,
+    "silver_versions_closed": 7484,
+    "identity_facts": 210,
+    "identity_facts_arrived_late_gt_2h": 200,
+    "accuracy": {
+      "patients_true": 3000,
+      "patients_reported": 3000,
+      "ghost_patients": 0,
+      "missing_patients": 0,
+      "demographics_exact": 1.0,
+      "encounter_owner": 1.0,
+      "encounter_state": 1.0,
+      "lab_owner": 1.0,
+      "lab_value": 1.0,
+      "facts_misattributed": 0,
+      "wrong_merge_records_restored": 1.0
+    },
+    "gold_published": {
+      "patients": 3000,
+      "encounters": 6097
+    },
+    "asof_reports_reproduced": "24/24",
+    "spark_equals_oracle": true,
+    "batches": [
+      {
+        "tx_ts": 1767388264,
+        "received": 1254,
+        "new_messages": 1208,
+        "redeliveries": 46,
+        "facts": 1370,
+        "closed": 0,
+        "opened": 1300,
+        "seconds": 28.352463251008885
+      },
+      {
+        "tx_ts": 1767497222,
+        "received": 1254,
+        "new_messages": 1202,
+        "redeliveries": 52,
+        "facts": 1641,
+        "closed": 63,
+        "opened": 1551,
+        "seconds": 18.5150408569898
+      },
+      {
+        "tx_ts": 1767582957,
+        "received": 1254,
+        "new_messages": 1182,
+        "redeliveries": 72,
+        "facts": 1812,
+        "closed": 133,
+        "opened": 1751,
+        "seconds": 17.876393129990902
+      },
+      {
+        "tx_ts": 1767661508,
+        "received": 1254,
+        "new_messages": 1197,
+        "redeliveries": 57,
+        "facts": 1847,
+        "closed": 197,
+        "opened": 1804,
+        "seconds": 18.692163505998906
+      },
+      {
+        "tx_ts": 1767763879,
+        "received": 1254,
+        "new_messages": 1193,
+        "redeliveries": 61,
+        "facts": 2382,
+        "closed": 292,
+        "opened": 2308,
+        "seconds": 19.711952555022435
+      },
+      {
+        "tx_ts": 1767866496,
+        "received": 1254,
+        "new_messages": 1186,
+        "redeliveries": 68,
+        "facts": 2291,
+        "closed": 330,
+        "opened": 2238,
+        "seconds": 19.253878755000187
+      },
+      {
+        "tx_ts": 1767963298,
+        "received": 1254,
+        "new_messages": 1209,
+        "redeliveries": 45,
+        "facts": 2325,
+        "closed": 358,
+        "opened": 2312,
+        "seconds": 29.670195575017715
+      },
+      {
+        "tx_ts": 1768058916,
+        "received": 1254,
+        "new_messages": 1196,
+        "redeliveries": 58,
+        "facts": 2360,
+        "closed": 340,
+        "opened": 2312,
+        "seconds": 34.95363689798978
+      },
+      {
+        "tx_ts": 1768155899,
+        "received": 1254,
+        "new_messages": 1179,
+        "redeliveries": 75,
+        "facts": 2261,
+        "closed": 369,
+        "opened": 2234,
+        "seconds": 32.76529637002386
+      },
+      {
+        "tx_ts": 1768257398,
+        "received": 1254,
+        "new_messages": 1196,
+        "redeliveries": 58,
+        "facts": 2300,
+        "closed": 378,
+        "opened": 2282,
+        "seconds": 43.8446292480221
+      },
+      {
+        "tx_ts": 1768363963,
+        "received": 1254,
+        "new_messages": 1206,
+        "redeliveries": 48,
+        "facts": 2451,
+        "closed": 300,
+        "opened": 2327,
+        "seconds": 34.95232506201137
+      },
+      {
+        "tx_ts": 1768467336,
+        "received": 1254,
+        "new_messages": 1186,
+        "redeliveries": 68,
+        "facts": 2375,
+        "closed": 303,
+        "opened": 2252,
+        "seconds": 31.397661081020487
+      },
+      {
+        "tx_ts": 1768575652,
+        "received": 1254,
+        "new_messages": 1180,
+        "redeliveries": 74,
+        "facts": 2349,
+        "closed": 328,
+        "opened": 2293,
+        "seconds": 33.65536852099467
+      },
+      {
+        "tx_ts": 1768678034,
+        "received": 1254,
+        "new_messages": 1189,
+        "redeliveries": 65,
+        "facts": 2428,
+        "closed": 313,
+        "opened": 2334,
+        "seconds": 32.419713751005474
+      },
+      {
+        "tx_ts": 1768785567,
+        "received": 1254,
+        "new_messages": 1192,
+        "redeliveries": 62,
+        "facts": 2311,
+        "closed": 350,
+        "opened": 2273,
+        "seconds": 30.117491545999656
+      },
+      {
+        "tx_ts": 1768899044,
+        "received": 1254,
+        "new_messages": 1194,
+        "redeliveries": 60,
+        "facts": 2355,
+        "closed": 329,
+        "opened": 2310,
+        "seconds": 31.098735503997887
+      },
+      {
+        "tx_ts": 1769016308,
+        "received": 1254,
+        "new_messages": 1197,
+        "redeliveries": 57,
+        "facts": 2362,
+        "closed": 334,
+        "opened": 2311,
+        "seconds": 29.499372004996985
+      },
+      {
+        "tx_ts": 1769137125,
+        "received": 1254,
+        "new_messages": 1184,
+        "redeliveries": 70,
+        "facts": 2370,
+        "closed": 299,
+        "opened": 2282,
+        "seconds": 31.665606256981846
+      },
+      {
+        "tx_ts": 1769246651,
+        "received": 1254,
+        "new_messages": 1183,
+        "redeliveries": 71,
+        "facts": 2332,
+        "closed": 330,
+        "opened": 2283,
+        "seconds": 30.403865805012174
+      },
+      {
+        "tx_ts": 1769351993,
+        "received": 1254,
+        "new_messages": 1183,
+        "redeliveries": 71,
+        "facts": 2368,
+        "closed": 323,
+        "opened": 2313,
+        "seconds": 36.23386207598378
+      },
+      {
+        "tx_ts": 1769467073,
+        "received": 1254,
+        "new_messages": 1195,
+        "redeliveries": 59,
+        "facts": 2327,
+        "closed": 335,
+        "opened": 2299,
+        "seconds": 32.26293836199329
+      },
+      {
+        "tx_ts": 1769558529,
+        "received": 1254,
+        "new_messages": 1200,
+        "redeliveries": 54,
+        "facts": 2377,
+        "closed": 285,
+        "opened": 2115,
+        "seconds": 34.59422860800987
+      },
+      {
+        "tx_ts": 1769631022,
+        "received": 1254,
+        "new_messages": 1173,
+        "redeliveries": 81,
+        "facts": 2636,
+        "closed": 293,
+        "opened": 2737,
+        "seconds": 35.94680983698345
+      },
+      {
+        "tx_ts": 1769988407,
+        "received": 1243,
+        "new_messages": 1158,
+        "redeliveries": 85,
+        "facts": 1462,
+        "closed": 902,
+        "opened": 2230,
+        "seconds": 29.199600354011636
+      }
+    ]
+  },
+  "bench_seconds": 1019.3
+}

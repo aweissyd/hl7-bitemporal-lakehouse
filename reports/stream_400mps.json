@@ -1,0 +1,62 @@
+{
+  "batches": 4,
+  "messages": 9943,
+  "facts": 17626,
+  "redeliveries_dropped": 466,
+  "apply_s_p50": 30.14,
+  "e2e_latency_s_p50": 76.08,
+  "e2e_latency_s_max": 105.17,
+  "trigger_seconds": 5,
+  "batches_detail": [
+    {
+      "batch_id": 1,
+      "messages": 468,
+      "new": 451,
+      "redeliveries": 17,
+      "facts": 520,
+      "apply_s": 24.45,
+      "e2e_latency_s_max": 26.38
+    },
+    {
+      "batch_id": 2,
+      "messages": 3996,
+      "new": 3809,
+      "redeliveries": 187,
+      "facts": 6953,
+      "apply_s": 35.83,
+      "e2e_latency_s_max": 61.33
+    },
+    {
+      "batch_id": 3,
+      "messages": 3997,
+      "new": 3810,
+      "redeliveries": 187,
+      "facts": 7568,
+      "apply_s": 37.72,
+      "e2e_latency_s_max": 90.83
+    },
+    {
+      "batch_id": 4,
+      "messages": 1482,
+      "new": 1407,
+      "redeliveries": 75,
+      "facts": 2585,
+      "apply_s": 23.15,
+      "e2e_latency_s_max": 105.17
+    }
+  ],
+  "accuracy_vs_truth": {
+    "patients_true": 1000,
+    "patients_reported": 1000,
+    "ghost_patients": 0,
+    "missing_patients": 0,
+    "demographics_exact": 1.0,
+    "encounter_owner": 1.0,
+    "encounter_state": 1.0,
+    "lab_owner": 1.0,
+    "lab_value": 1.0,
+    "facts_misattributed": 0,
+    "wrong_merge_records_restored": 1.0
+  },
+  "producer_rate_msgs_per_s": 400
+}
