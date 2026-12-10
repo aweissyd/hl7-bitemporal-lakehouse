@@ -1,0 +1,40 @@
+name: hl7lake
+
+services:
+  redpanda:
+    image: docker.redpanda.com/redpandadata/redpanda:v24.2.7
+    command:
+      - redpanda start --smp 1 --memory 1G --overprovisioned --node-id 0 --check=false
+      - --kafka-addr internal://0.0.0.0:9092,external://0.0.0.0:19092
+      - --advertise-kafka-addr internal://redpanda:9092,external://localhost:19092
+    ports: ["19092:19092"]
+    healthcheck:
+      test: ["CMD-SHELL", "rpk cluster health | grep -q 'Healthy:.*true'"]
+      interval: 5s
+      retries: 20
+
+  topic-init:
+    image: docker.redpanda.com/redpandadata/redpanda:v24.2.7
+    depends_on: { redpanda: { condition: service_healthy } }
+    entrypoint: ["rpk", "topic", "create", "hl7.adt-oru", "-p", "6", "-X", "brokers=redpanda:9092"]
+    restart: "no"
+
+  api:
+    build: .
+    environment:
+      HL7LAKE_LAKE: /data/lake
+      HL7LAKE_KAFKA_BOOTSTRAP: redpanda:9092
+    volumes: ["./data:/data"]
+    ports: ["8000:8000"]
+    depends_on: { redpanda: { condition: service_healthy } }
+
+  stream:
+    build: .
+    command: ["hl7lake", "stream", "--bootstrap", "redpanda:9092", "--lake", "/data/lake",
+              "--checkpoint", "/data/checkpoints/hl7", "--report", "/data/stream.json"]
+    volumes: ["./data:/data", "ivy-cache:/root/.ivy2.5.2"]
+    depends_on: { topic-init: { condition: service_completed_successfully } }
+    profiles: ["stream"]
+
+volumes:
+  ivy-cache:
